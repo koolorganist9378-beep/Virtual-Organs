@@ -1,0 +1,397 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111210;
+    color: #f2f0e9;
+    font-family: 'Inter', sans-serif;
+}
+
+.gold {
+    color: #c9a45c;
+}
+
+.eyebrow {
+    color: #c9a45c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #171815;
+    border-bottom: 1px solid #303027;
+}
+
+.logo {
+    color: #f2f0e9;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: #c9a45c;
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #c5c2b9;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c9a45c;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17,18,16,0.98) 0%,
+            rgba(17,18,16,0.85) 55%,
+            rgba(17,18,16,0.35) 100%
+        ),
+        url("images/hero-organ.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: #c3c1b8;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 480px;
+    margin-bottom: 35px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: #c9a45c;
+    color: #171815;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #e2c17e;
+    transform: translateY(-2px);
+}
+
+/* COLLECTION SECTION */
+
+.collection {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.section-description {
+    color: #99988f;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.organ-count {
+    color: #c9a45c;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* SEARCH */
+
+.collection-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.collection-controls input,
+.collection-controls select {
+    background: #1c1d19;
+    color: #f2f0e9;
+    border: 1px solid #38392f;
+    padding: 14px 16px;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.collection-controls input {
+    flex: 1;
+}
+
+.collection-controls select {
+    min-width: 170px;
+}
+
+.collection-controls input:focus,
+.collection-controls select:focus {
+    outline: 1px solid #c9a45c;
+}
+
+/* ORGAN CARDS */
+
+.organ-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.organ-card {
+    background: #1b1c18;
+    border: 1px solid #303027;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.organ-card:hover {
+    transform: translateY(-6px);
+    border-color: #a88a50;
+}
+
+.organ-image {
+    height: 210px;
+    background: #292a23;
+    position: relative;
+    overflow: hidden;
+}
+
+.organ-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.organ-card:hover .organ-image img {
+    transform: scale(1.05);
+}
+
+.organ-status {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 7px 11px;
+    background: #c9a45c;
+    color: #171815;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 2px;
+}
+
+.organ-status.soon {
+    background: #393a34;
+    color: #ddd8ca;
+}
+
+.organ-info {
+    padding: 23px;
+}
+
+.organ-location {
+    color: #c9a45c;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.organ-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.organ-info p {
+    color: #99988f;
+    font-size: 12px;
+    line-height: 1.7;
+    min-height: 42px;
+}
+
+.organ-link {
+    display: inline-block;
+    color: #c9a45c;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 22px;
+}
+
+.organ-link:hover {
+    color: #f0d08c;
+}
+
+.organ-link.disabled {
+    color: #77766e;
+    cursor: default;
+}
+
+.empty-message {
+    color: #99988f;
+    text-align: center;
+    padding: 50px;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #191a16;
+    text-align: center;
+    padding: 90px 15%;
+    border-top: 1px solid #303027;
+}
+
+.about h2 {
+    margin-bottom: 25px;
+}
+
+.about > p:last-child {
+    color: #aaa99f;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* FOOTER */
+
+footer {
+    background: #10110f;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #77766e;
+    font-size: 11px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+    .organ-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .collection {
+        padding: 60px 6%;
+    }
+
+    .organ-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .collection-controls {
+        flex-direction: column;
+    }
+
+    .collection-controls select {
+        width: 100%;
+    }
+
+    .about {
+        padding: 65px 8%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
